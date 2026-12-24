@@ -73,4 +73,4 @@ python3 -m unittest discover -s tests   # 不需要核網的測試
 
 ## 來源
 
-`smartlock/` 的人臉辨識模組改寫自我參與的智慧門鎖專題（smart-door-lock）。模型：YuNet、SFace（OpenCV Zoo，Apache-2.0），MiniFASNet（facenox/face-antispoof-onnx，Apache-2.0）。
+`smartlock/` 的人臉辨識模組改寫自我參與的智慧門鎖專題 [smart-door-lock](https://github.com/Ehsu745/smart-door-lock)。模型：YuNet、SFace（OpenCV Zoo，Apache-2.0），MiniFASNet（facenox/face-antispoof-onnx，Apache-2.0）。

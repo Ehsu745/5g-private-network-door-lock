@@ -1,0 +1,38 @@
+# 本機紀錄、課程文件、給 Claude 的交接（不上傳）
+_private/
+CLAUDE.md
+
+# 本機設定與金鑰
+.env
+# UERANSIM 設定，含 SIM 的 K／OPc
+core/generated/
+
+# 人臉資料、錄影、快照、打包檔（不上傳）
+smartlock_home/
+faces/
+records/
+door_snaps/
+face_feats.npz
+id_map.txt
+door_residents.json
+smartlock.env
+*.npz
+*.tgz
+*.zip
+*.mp4
+*.h264
+*.jpg
+*.jpeg
+*.png
+
+# 產生的檔案
+*.pdf
+# 38 MB，第一次執行自動下載
+models/face_recognition_sface_*.onnx
+
+# 環境
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+._*

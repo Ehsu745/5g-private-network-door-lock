@@ -1,0 +1,4 @@
+opencv-python==4.11.0.86   # 和 Pi 4、邊緣端同版；只有 --source camera 與真正的辨識器需要
+numpy
+pyserial        # 只有 --serial 需要
+pymongo         # 只有邊緣端的門禁資料庫（doorlink.doordb、edge_server --db）需要
